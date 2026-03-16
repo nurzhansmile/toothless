@@ -41,20 +41,26 @@
 }
 
 .parent_block {
-    height: 500px;
-    width: 500px;
+    height: 555px;
+    width: 875px;
     border: 1px solid var(--orange);
     position: relative;
     margin: 0 auto;
+     background-image:
+    url("../image/oluh.jpg");
+  background-position: center;
+  background-attachment: fixed;
+  /* background-size: cover; */
 }
 
-.child_block {
-    position: absolute;
-    top: 0;
-    width: 50px;
-    height: 50px;
-    background-color: red;
+.child_block img{
+  width: 150px;
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform:scaleX(-1) ;
 }
+
 
 .inner_move_block {
     margin-top: 50px;
