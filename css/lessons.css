@@ -27,79 +27,92 @@
 }
 
 /* TAB SLIDER */
-
 .tab_slider {
-  background: #111; /* темный фон */
-  padding: 80px 0;
-  position: relative;
-  min-height: 1200px;
+  background: #111;
+  padding: 16px 20px;
   color: white;
-  font-family: 'Segoe UI', sans-serif;
+  font-family: "Segoe UI", sans-serif;
 }
 
+.inner_tab_slider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap; /* чтобы не ломалось на маленьких экранах */
+}
+
+/* Блок с картинкой */
 .tab_contents_block {
   position: relative;
-  max-width: 800px;
-  margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 20px;
+  width: 1175px;
+  height: 490px;
 }
 
+/* Слайды */
 .tab_content_block {
-  position: absolute; 
-  width: 700px;
-  height: 700px;
+  position: absolute;
+  inset: 0;
   border-radius: 15px;
   overflow: hidden;
   opacity: 0;
-  transition: opacity 1s ease, transform 0.8s ease;
-  box-shadow: 0 15px 40px rgba(0,0,0,0.7);
+  transition:
+    opacity 0.5s ease,
+    transform 0.5s ease;
 }
 
 .tab_content_block img {
   width: 100%;
   height: 100%;
-  object-fit: cover;}
+  object-fit: cover;
+}
 
+/* Активный */
 .tab_content_block.active {
   opacity: 1;
-  z-index: 10;
-  transform: scale(1); 
+  transform: scale(1);
+  z-index: 1;
 }
 
+/* Кнопки */
 .tab_content_items {
   display: flex;
-  gap: 10px;
-  margin-top: 750px; 
-  flex-wrap: wrap;
-  justify-content: center;
+  /* flex-direction: column; */
+  gap: 12px;
 }
 
+/* Кнопка */
 .tab_content_item {
-  padding: 8px 15px;
+  width: 255px;
+  height: 150px;
+  padding: 8px;
   background: #222;
   color: white;
   border-radius: 8px;
-  border: 2px solid #ff7f00; 
+  border: 2px solid #c41f25;
   font-size: 16px;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: 0.3s;
 }
-
+.tab_content_item img {
+  width: 230px;
+  height: 130px;
+  background-size: cover;
+}
 .tab_content_item:hover {
-  background: #ff7f00;
+  background: #c41f25;
   color: black;
   transform: scale(1.05);
 }
 
+/* Активная кнопка */
 .tab_content_item_active {
-  background: #ff7f00;
+  background: #c41f25;
   color: black;
   font-weight: 600;
   border: 2px solid white;
 }
+
 /*------CARD SWITCHER------*/
 
 .card_switcher {
@@ -135,6 +148,7 @@
   align-items: center;
   justify-content: space-between;
 }
+
 
 /*-------CONVERTER--------*/
 
